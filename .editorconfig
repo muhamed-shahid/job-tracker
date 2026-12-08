@@ -1,0 +1,12 @@
+# https://editorconfig.org
+# Settings match the existing code style so that saving a file
+# does not reformat it.
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 2
+
+[server/**.js]
+indent_size = 4
