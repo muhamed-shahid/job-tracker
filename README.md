@@ -2,7 +2,9 @@
 
 A full-stack MERN application for tracking job applications. Users create an account, log in, and manage their applications from a personal dashboard that shows status counts, search and filtering.
 
-**[Live Demo](https://job-tracker-q33anwyy8-muhamed-shahids-projects.vercel.app/login)**
+**[Live Demo](https://job-tracker-q33anwyy8-muhamed-shahids-projects.vercel.app/)**
+
+> **Note:** the backend API is hosted on Render and may be unavailable at times, for example while the service is sleeping or down. If it is unavailable, the frontend still loads but registration and login will not work.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
