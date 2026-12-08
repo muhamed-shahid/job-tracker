@@ -66,14 +66,12 @@ exports.login = async (req,res)=>{
         )
         res.json({token})
 
-        console.log("TOKEN:",token);
     }catch(err){
         res.status(500).json({
             message:"Server error"
         })
     }
 
-    console.log("LOGIN SECRET:", process.env.JWT_SECRET);
     
     
 }
